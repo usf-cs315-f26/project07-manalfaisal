@@ -1,0 +1,1588 @@
+{
+  "version": "1.6",
+  "timestamp": "2026-12-07T22:00:57.947Z",
+  "name": "hazard-unit",
+  "interface": {
+    "inputs": [],
+    "outputs": []
+  },
+  "nextCircuitId": 2,
+  "components": [
+    {
+      "id": "tunnel_1796680388808_tighup0vd",
+      "type": "tunnel",
+      "x": 4,
+      "y": 5,
+      "props": {
+        "label": "RR1_2",
+        "rotation": 180,
+        "direction": "output"
+      },
+      "ports": [
+        {
+          "name": "0",
+          "x": 2,
+          "y": 1,
+          "direction": "output"
+        }
+      ]
+    },
+    {
+      "id": "tunnel_1796680388808_scgqc7b7c",
+      "type": "tunnel",
+      "x": 4,
+      "y": 7,
+      "props": {
+        "label": "WR_3",
+        "rotation": 180,
+        "direction": "output"
+      },
+      "ports": [
+        {
+          "name": "0",
+          "x": 2,
+          "y": 1,
+          "direction": "output"
+        }
+      ]
+    },
+    {
+      "id": "tunnel_1796680388808_g5zhlo0j4",
+      "type": "tunnel",
+      "x": 13,
+      "y": 8,
+      "props": {
+        "label": "RFW_3",
+        "rotation": 180,
+        "direction": "output"
+      },
+      "ports": [
+        {
+          "name": "0",
+          "x": 2,
+          "y": 1,
+          "direction": "output"
+        }
+      ]
+    },
+    {
+      "id": "compare_1796680388808_fuangkp9f",
+      "type": "compare",
+      "x": 7,
+      "y": 4,
+      "props": {
+        "bits": 5,
+        "label": "=",
+        "rotation": 0
+      },
+      "ports": [
+        {
+          "name": "a",
+          "x": 0,
+          "y": 2,
+          "direction": "input"
+        },
+        {
+          "name": "b",
+          "x": 0,
+          "y": 4,
+          "direction": "input"
+        },
+        {
+          "name": "lt",
+          "x": 4,
+          "y": 1,
+          "direction": "output"
+        },
+        {
+          "name": "eq",
+          "x": 4,
+          "y": 3,
+          "direction": "output"
+        },
+        {
+          "name": "gt",
+          "x": 4,
+          "y": 5,
+          "direction": "output"
+        }
+      ]
+    },
+    {
+      "id": "and-gate_1796680388808_8r6z9ziqq",
+      "type": "and-gate",
+      "x": 16,
+      "y": 7,
+      "props": {
+        "gateType": "and",
+        "numInputs": 2,
+        "bits": 1,
+        "label": "",
+        "rotation": 0,
+        "invertedInputs": []
+      },
+      "ports": [
+        {
+          "name": "0",
+          "x": 0,
+          "y": 0,
+          "direction": "input"
+        },
+        {
+          "name": "1",
+          "x": 0,
+          "y": 2,
+          "direction": "input"
+        },
+        {
+          "name": "0",
+          "x": 3.6666666666666665,
+          "y": 1,
+          "direction": "output"
+        }
+      ]
+    },
+    {
+      "id": "tunnel_1796680388808_lzn37arlu",
+      "type": "tunnel",
+      "x": 4,
+      "y": 12,
+      "props": {
+        "label": "RR1_2",
+        "rotation": 180,
+        "direction": "output"
+      },
+      "ports": [
+        {
+          "name": "0",
+          "x": 2,
+          "y": 1,
+          "direction": "output"
+        }
+      ]
+    },
+    {
+      "id": "tunnel_1796680388808_bmzknczot",
+      "type": "tunnel",
+      "x": 4,
+      "y": 14,
+      "props": {
+        "label": "WR_4",
+        "rotation": 180,
+        "direction": "output"
+      },
+      "ports": [
+        {
+          "name": "0",
+          "x": 2,
+          "y": 1,
+          "direction": "output"
+        }
+      ]
+    },
+    {
+      "id": "tunnel_1796680388808_23b5r1fg3",
+      "type": "tunnel",
+      "x": 13,
+      "y": 15,
+      "props": {
+        "label": "RFW_4",
+        "rotation": 180,
+        "direction": "output"
+      },
+      "ports": [
+        {
+          "name": "0",
+          "x": 2,
+          "y": 1,
+          "direction": "output"
+        }
+      ]
+    },
+    {
+      "id": "compare_1796680388808_m4elwga5c",
+      "type": "compare",
+      "x": 7,
+      "y": 11,
+      "props": {
+        "bits": 5,
+        "label": "=",
+        "rotation": 0
+      },
+      "ports": [
+        {
+          "name": "a",
+          "x": 0,
+          "y": 2,
+          "direction": "input"
+        },
+        {
+          "name": "b",
+          "x": 0,
+          "y": 4,
+          "direction": "input"
+        },
+        {
+          "name": "lt",
+          "x": 4,
+          "y": 1,
+          "direction": "output"
+        },
+        {
+          "name": "eq",
+          "x": 4,
+          "y": 3,
+          "direction": "output"
+        },
+        {
+          "name": "gt",
+          "x": 4,
+          "y": 5,
+          "direction": "output"
+        }
+      ]
+    },
+    {
+      "id": "and-gate_1796680388808_muiw54b1k",
+      "type": "and-gate",
+      "x": 16,
+      "y": 14,
+      "props": {
+        "gateType": "and",
+        "numInputs": 2,
+        "bits": 1,
+        "label": "",
+        "rotation": 0,
+        "invertedInputs": []
+      },
+      "ports": [
+        {
+          "name": "0",
+          "x": 0,
+          "y": 0,
+          "direction": "input"
+        },
+        {
+          "name": "1",
+          "x": 0,
+          "y": 2,
+          "direction": "input"
+        },
+        {
+          "name": "0",
+          "x": 3.6666666666666665,
+          "y": 1,
+          "direction": "output"
+        }
+      ]
+    },
+    {
+      "id": "tunnel_1796680388808_fi8lpoioa",
+      "type": "tunnel",
+      "x": 34,
+      "y": 4,
+      "props": {
+        "label": "RR0_2",
+        "rotation": 180,
+        "direction": "output"
+      },
+      "ports": [
+        {
+          "name": "0",
+          "x": 2,
+          "y": 1,
+          "direction": "output"
+        }
+      ]
+    },
+    {
+      "id": "tunnel_1796680388809_ks03spuv8",
+      "type": "tunnel",
+      "x": 34,
+      "y": 6,
+      "props": {
+        "label": "WR_3",
+        "rotation": 180,
+        "direction": "output"
+      },
+      "ports": [
+        {
+          "name": "0",
+          "x": 2,
+          "y": 1,
+          "direction": "output"
+        }
+      ]
+    },
+    {
+      "id": "tunnel_1796680388809_blktbi1cl",
+      "type": "tunnel",
+      "x": 43,
+      "y": 7,
+      "props": {
+        "label": "RFW_3",
+        "rotation": 180,
+        "direction": "output"
+      },
+      "ports": [
+        {
+          "name": "0",
+          "x": 2,
+          "y": 1,
+          "direction": "output"
+        }
+      ]
+    },
+    {
+      "id": "compare_1796680388809_pjqo6wplc",
+      "type": "compare",
+      "x": 37,
+      "y": 3,
+      "props": {
+        "bits": 5,
+        "label": "=",
+        "rotation": 0
+      },
+      "ports": [
+        {
+          "name": "a",
+          "x": 0,
+          "y": 2,
+          "direction": "input"
+        },
+        {
+          "name": "b",
+          "x": 0,
+          "y": 4,
+          "direction": "input"
+        },
+        {
+          "name": "lt",
+          "x": 4,
+          "y": 1,
+          "direction": "output"
+        },
+        {
+          "name": "eq",
+          "x": 4,
+          "y": 3,
+          "direction": "output"
+        },
+        {
+          "name": "gt",
+          "x": 4,
+          "y": 5,
+          "direction": "output"
+        }
+      ]
+    },
+    {
+      "id": "and-gate_1796680388809_179kb68iv",
+      "type": "and-gate",
+      "x": 46,
+      "y": 6,
+      "props": {
+        "gateType": "and",
+        "numInputs": 2,
+        "bits": 1,
+        "label": "",
+        "rotation": 0,
+        "invertedInputs": []
+      },
+      "ports": [
+        {
+          "name": "0",
+          "x": 0,
+          "y": 0,
+          "direction": "input"
+        },
+        {
+          "name": "1",
+          "x": 0,
+          "y": 2,
+          "direction": "input"
+        },
+        {
+          "name": "0",
+          "x": 3.6666666666666665,
+          "y": 1,
+          "direction": "output"
+        }
+      ]
+    },
+    {
+      "id": "tunnel_1796680388809_39g9xinof",
+      "type": "tunnel",
+      "x": 34,
+      "y": 11,
+      "props": {
+        "label": "RR0_2",
+        "rotation": 180,
+        "direction": "output"
+      },
+      "ports": [
+        {
+          "name": "0",
+          "x": 2,
+          "y": 1,
+          "direction": "output"
+        }
+      ]
+    },
+    {
+      "id": "tunnel_1796680388809_86c6f6t7f",
+      "type": "tunnel",
+      "x": 34,
+      "y": 13,
+      "props": {
+        "label": "WR_4",
+        "rotation": 180,
+        "direction": "output"
+      },
+      "ports": [
+        {
+          "name": "0",
+          "x": 2,
+          "y": 1,
+          "direction": "output"
+        }
+      ]
+    },
+    {
+      "id": "tunnel_1796680388809_uinb9p36r",
+      "type": "tunnel",
+      "x": 43,
+      "y": 14,
+      "props": {
+        "label": "RFW_4",
+        "rotation": 180,
+        "direction": "output"
+      },
+      "ports": [
+        {
+          "name": "0",
+          "x": 2,
+          "y": 1,
+          "direction": "output"
+        }
+      ]
+    },
+    {
+      "id": "compare_1796680388809_c2rgapxrw",
+      "type": "compare",
+      "x": 37,
+      "y": 10,
+      "props": {
+        "bits": 5,
+        "label": "=",
+        "rotation": 0
+      },
+      "ports": [
+        {
+          "name": "a",
+          "x": 0,
+          "y": 2,
+          "direction": "input"
+        },
+        {
+          "name": "b",
+          "x": 0,
+          "y": 4,
+          "direction": "input"
+        },
+        {
+          "name": "lt",
+          "x": 4,
+          "y": 1,
+          "direction": "output"
+        },
+        {
+          "name": "eq",
+          "x": 4,
+          "y": 3,
+          "direction": "output"
+        },
+        {
+          "name": "gt",
+          "x": 4,
+          "y": 5,
+          "direction": "output"
+        }
+      ]
+    },
+    {
+      "id": "and-gate_1796680388809_6318r6aiv",
+      "type": "and-gate",
+      "x": 46,
+      "y": 13,
+      "props": {
+        "gateType": "and",
+        "numInputs": 2,
+        "bits": 1,
+        "label": "",
+        "rotation": 0,
+        "invertedInputs": []
+      },
+      "ports": [
+        {
+          "name": "0",
+          "x": 0,
+          "y": 0,
+          "direction": "input"
+        },
+        {
+          "name": "1",
+          "x": 0,
+          "y": 2,
+          "direction": "input"
+        },
+        {
+          "name": "0",
+          "x": 3.6666666666666665,
+          "y": 1,
+          "direction": "output"
+        }
+      ]
+    },
+    {
+      "id": "input_1_1796680558287",
+      "type": "input",
+      "x": 7,
+      "y": 22,
+      "props": {
+        "base": 10,
+        "bits": 5,
+        "rotation": 0,
+        "label": "RR0_2"
+      },
+      "ports": [
+        {
+          "name": "0",
+          "x": 1,
+          "y": 0,
+          "direction": "output"
+        }
+      ]
+    },
+    {
+      "id": "input_1796680571203_uwludckvd",
+      "type": "input",
+      "x": 7,
+      "y": 25,
+      "props": {
+        "base": 10,
+        "bits": 5,
+        "rotation": 0,
+        "label": "RR1_2"
+      },
+      "ports": [
+        {
+          "name": "0",
+          "x": 1,
+          "y": 0,
+          "direction": "output"
+        }
+      ]
+    },
+    {
+      "id": "input_1796680571588_4v7f4ntxo",
+      "type": "input",
+      "x": 7,
+      "y": 28,
+      "props": {
+        "base": 10,
+        "bits": 5,
+        "rotation": 0,
+        "label": "WR_3"
+      },
+      "ports": [
+        {
+          "name": "0",
+          "x": 1,
+          "y": 0,
+          "direction": "output"
+        }
+      ]
+    },
+    {
+      "id": "input_1796680573156_lh37a9exi",
+      "type": "input",
+      "x": 7,
+      "y": 31,
+      "props": {
+        "base": 10,
+        "bits": 5,
+        "rotation": 0,
+        "label": "WR_4"
+      },
+      "ports": [
+        {
+          "name": "0",
+          "x": 1,
+          "y": 0,
+          "direction": "output"
+        }
+      ]
+    },
+    {
+      "id": "input_1796680597396_qpkggi33b",
+      "type": "input",
+      "x": 7,
+      "y": 34,
+      "props": {
+        "base": 10,
+        "bits": 1,
+        "rotation": 0,
+        "label": "RFW_3"
+      },
+      "ports": [
+        {
+          "name": "0",
+          "x": 1,
+          "y": 0,
+          "direction": "output"
+        }
+      ]
+    },
+    {
+      "id": "input_1796680597535_lwjaq9yxb",
+      "type": "input",
+      "x": 7,
+      "y": 37,
+      "props": {
+        "base": 10,
+        "bits": 1,
+        "rotation": 0,
+        "label": "RFW_4"
+      },
+      "ports": [
+        {
+          "name": "0",
+          "x": 1,
+          "y": 0,
+          "direction": "output"
+        }
+      ]
+    },
+    {
+      "id": "tunnel_17_1796680629686",
+      "type": "tunnel",
+      "x": 10,
+      "y": 21,
+      "props": {
+        "label": "RR0_2",
+        "rotation": 0,
+        "direction": "input"
+      },
+      "ports": [
+        {
+          "name": "0",
+          "x": 0,
+          "y": 1,
+          "direction": "input"
+        }
+      ]
+    },
+    {
+      "id": "tunnel_1796680641995_t8jiw4f5d",
+      "type": "tunnel",
+      "x": 10,
+      "y": 24,
+      "props": {
+        "label": "RR1_2",
+        "rotation": 0,
+        "direction": "input"
+      },
+      "ports": [
+        {
+          "name": "0",
+          "x": 0,
+          "y": 1,
+          "direction": "input"
+        }
+      ]
+    },
+    {
+      "id": "tunnel_1796680642611_rz545j0wb",
+      "type": "tunnel",
+      "x": 10,
+      "y": 27,
+      "props": {
+        "label": "WR_3",
+        "rotation": 0,
+        "direction": "input"
+      },
+      "ports": [
+        {
+          "name": "0",
+          "x": 0,
+          "y": 1,
+          "direction": "input"
+        }
+      ]
+    },
+    {
+      "id": "tunnel_1796680643012_l8o84aiet",
+      "type": "tunnel",
+      "x": 10,
+      "y": 30,
+      "props": {
+        "label": "WR_4",
+        "rotation": 0,
+        "direction": "input"
+      },
+      "ports": [
+        {
+          "name": "0",
+          "x": 0,
+          "y": 1,
+          "direction": "input"
+        }
+      ]
+    },
+    {
+      "id": "tunnel_1796680643477_eo1yl9u6g",
+      "type": "tunnel",
+      "x": 10,
+      "y": 33,
+      "props": {
+        "label": "RFW_3",
+        "rotation": 0,
+        "direction": "input"
+      },
+      "ports": [
+        {
+          "name": "0",
+          "x": 0,
+          "y": 1,
+          "direction": "input"
+        }
+      ]
+    },
+    {
+      "id": "tunnel_1796680644035_4vpkd3dgm",
+      "type": "tunnel",
+      "x": 10,
+      "y": 36,
+      "props": {
+        "label": "RFW_4",
+        "rotation": 0,
+        "direction": "input"
+      },
+      "ports": [
+        {
+          "name": "0",
+          "x": 0,
+          "y": 1,
+          "direction": "input"
+        }
+      ]
+    },
+    {
+      "id": "output_1796680757863_8f67yx244",
+      "type": "output",
+      "x": 51,
+      "y": 7,
+      "props": {
+        "bits": 1,
+        "base": 10,
+        "color": null,
+        "rotation": 0,
+        "label": "H0_3"
+      },
+      "ports": [
+        {
+          "name": "0",
+          "x": 0,
+          "y": 0,
+          "direction": "input"
+        }
+      ]
+    },
+    {
+      "id": "output_1_1796680722338",
+      "type": "output",
+      "x": 21,
+      "y": 8,
+      "props": {
+        "bits": 1,
+        "base": 10,
+        "color": null,
+        "rotation": 0,
+        "label": "H1_3"
+      },
+      "ports": [
+        {
+          "name": "0",
+          "x": 0,
+          "y": 0,
+          "direction": "input"
+        }
+      ]
+    },
+    {
+      "id": "output_1796680758080_hgvazz6ri",
+      "type": "output",
+      "x": 51,
+      "y": 14,
+      "props": {
+        "bits": 1,
+        "base": 10,
+        "color": null,
+        "rotation": 0,
+        "label": "H0_4"
+      },
+      "ports": [
+        {
+          "name": "0",
+          "x": 0,
+          "y": 0,
+          "direction": "input"
+        }
+      ]
+    },
+    {
+      "id": "output_1796680757709_b93d3p3dk",
+      "type": "output",
+      "x": 21,
+      "y": 15,
+      "props": {
+        "bits": 1,
+        "base": 10,
+        "color": null,
+        "rotation": 0,
+        "label": "H1_4"
+      },
+      "ports": [
+        {
+          "name": "0",
+          "x": 0,
+          "y": 0,
+          "direction": "input"
+        }
+      ]
+    }
+  ],
+  "wires": [
+    {
+      "id": "wire_1796680388809_0rk6izsu6",
+      "points": [
+        {
+          "x": 6,
+          "y": 6
+        },
+        {
+          "x": 7,
+          "y": 6
+        }
+      ],
+      "startConnection": {
+        "pos": {
+          "x": 6,
+          "y": 6
+        },
+        "portType": "output"
+      },
+      "endConnection": {
+        "pos": {
+          "x": 7,
+          "y": 6
+        },
+        "portType": "input"
+      },
+      "bits": 5
+    },
+    {
+      "id": "wire_1796680388809_zxbwn44qo",
+      "points": [
+        {
+          "x": 6,
+          "y": 8
+        },
+        {
+          "x": 7,
+          "y": 8
+        }
+      ],
+      "startConnection": {
+        "pos": {
+          "x": 6,
+          "y": 8
+        },
+        "portType": "output"
+      },
+      "endConnection": {
+        "pos": {
+          "x": 7,
+          "y": 8
+        },
+        "portType": "input"
+      },
+      "bits": 5
+    },
+    {
+      "id": "wire_1796680388809_ywx6ofupj",
+      "points": [
+        {
+          "x": 15,
+          "y": 9
+        },
+        {
+          "x": 16,
+          "y": 9
+        }
+      ],
+      "startConnection": {
+        "pos": {
+          "x": 15,
+          "y": 9
+        },
+        "portType": "output"
+      },
+      "endConnection": {
+        "pos": {
+          "x": 16,
+          "y": 9
+        },
+        "portType": "input"
+      },
+      "bits": 1
+    },
+    {
+      "id": "wire_1796680388809_nqxbemjd6",
+      "points": [
+        {
+          "x": 11,
+          "y": 7
+        },
+        {
+          "x": 16,
+          "y": 7
+        }
+      ],
+      "startConnection": {
+        "pos": {
+          "x": 11,
+          "y": 7
+        },
+        "portType": "output"
+      },
+      "endConnection": {
+        "pos": {
+          "x": 16,
+          "y": 7
+        },
+        "portType": "input"
+      },
+      "bits": 1
+    },
+    {
+      "id": "wire_1796680388809_26e961cqx",
+      "points": [
+        {
+          "x": 6,
+          "y": 13
+        },
+        {
+          "x": 7,
+          "y": 13
+        }
+      ],
+      "startConnection": {
+        "pos": {
+          "x": 6,
+          "y": 13
+        },
+        "portType": "output"
+      },
+      "endConnection": {
+        "pos": {
+          "x": 7,
+          "y": 13
+        },
+        "portType": "input"
+      },
+      "bits": 5
+    },
+    {
+      "id": "wire_1796680388809_magvf7odp",
+      "points": [
+        {
+          "x": 6,
+          "y": 15
+        },
+        {
+          "x": 7,
+          "y": 15
+        }
+      ],
+      "startConnection": {
+        "pos": {
+          "x": 6,
+          "y": 15
+        },
+        "portType": "output"
+      },
+      "endConnection": {
+        "pos": {
+          "x": 7,
+          "y": 15
+        },
+        "portType": "input"
+      },
+      "bits": 5
+    },
+    {
+      "id": "wire_1796680388809_kallxwu1e",
+      "points": [
+        {
+          "x": 15,
+          "y": 16
+        },
+        {
+          "x": 16,
+          "y": 16
+        }
+      ],
+      "startConnection": {
+        "pos": {
+          "x": 15,
+          "y": 16
+        },
+        "portType": "output"
+      },
+      "endConnection": {
+        "pos": {
+          "x": 16,
+          "y": 16
+        },
+        "portType": "input"
+      },
+      "bits": 1
+    },
+    {
+      "id": "wire_1796680388809_06vufdjmc",
+      "points": [
+        {
+          "x": 11,
+          "y": 14
+        },
+        {
+          "x": 16,
+          "y": 14
+        }
+      ],
+      "startConnection": {
+        "pos": {
+          "x": 11,
+          "y": 14
+        },
+        "portType": "output"
+      },
+      "endConnection": {
+        "pos": {
+          "x": 16,
+          "y": 14
+        },
+        "portType": "input"
+      },
+      "bits": 1
+    },
+    {
+      "id": "wire_1796680388809_mb51jfcbw",
+      "points": [
+        {
+          "x": 36,
+          "y": 5
+        },
+        {
+          "x": 37,
+          "y": 5
+        }
+      ],
+      "startConnection": {
+        "pos": {
+          "x": 36,
+          "y": 5
+        },
+        "portType": "output"
+      },
+      "endConnection": {
+        "pos": {
+          "x": 37,
+          "y": 5
+        },
+        "portType": "input"
+      },
+      "bits": 5
+    },
+    {
+      "id": "wire_1796680388809_ud0i19r8v",
+      "points": [
+        {
+          "x": 36,
+          "y": 7
+        },
+        {
+          "x": 37,
+          "y": 7
+        }
+      ],
+      "startConnection": {
+        "pos": {
+          "x": 36,
+          "y": 7
+        },
+        "portType": "output"
+      },
+      "endConnection": {
+        "pos": {
+          "x": 37,
+          "y": 7
+        },
+        "portType": "input"
+      },
+      "bits": 5
+    },
+    {
+      "id": "wire_1796680388809_78fzoj9z3",
+      "points": [
+        {
+          "x": 45,
+          "y": 8
+        },
+        {
+          "x": 46,
+          "y": 8
+        }
+      ],
+      "startConnection": {
+        "pos": {
+          "x": 45,
+          "y": 8
+        },
+        "portType": "output"
+      },
+      "endConnection": {
+        "pos": {
+          "x": 46,
+          "y": 8
+        },
+        "portType": "input"
+      },
+      "bits": 1
+    },
+    {
+      "id": "wire_1796680388809_x7lowpaoq",
+      "points": [
+        {
+          "x": 41,
+          "y": 6
+        },
+        {
+          "x": 46,
+          "y": 6
+        }
+      ],
+      "startConnection": {
+        "pos": {
+          "x": 41,
+          "y": 6
+        },
+        "portType": "output"
+      },
+      "endConnection": {
+        "pos": {
+          "x": 46,
+          "y": 6
+        },
+        "portType": "input"
+      },
+      "bits": 1
+    },
+    {
+      "id": "wire_1796680388809_h04flvwao",
+      "points": [
+        {
+          "x": 36,
+          "y": 12
+        },
+        {
+          "x": 37,
+          "y": 12
+        }
+      ],
+      "startConnection": {
+        "pos": {
+          "x": 36,
+          "y": 12
+        },
+        "portType": "output"
+      },
+      "endConnection": {
+        "pos": {
+          "x": 37,
+          "y": 12
+        },
+        "portType": "input"
+      },
+      "bits": 5
+    },
+    {
+      "id": "wire_1796680388809_idfw1wq7v",
+      "points": [
+        {
+          "x": 36,
+          "y": 14
+        },
+        {
+          "x": 37,
+          "y": 14
+        }
+      ],
+      "startConnection": {
+        "pos": {
+          "x": 36,
+          "y": 14
+        },
+        "portType": "output"
+      },
+      "endConnection": {
+        "pos": {
+          "x": 37,
+          "y": 14
+        },
+        "portType": "input"
+      },
+      "bits": 5
+    },
+    {
+      "id": "wire_1796680388809_be5lgt1o4",
+      "points": [
+        {
+          "x": 45,
+          "y": 15
+        },
+        {
+          "x": 46,
+          "y": 15
+        }
+      ],
+      "startConnection": {
+        "pos": {
+          "x": 45,
+          "y": 15
+        },
+        "portType": "output"
+      },
+      "endConnection": {
+        "pos": {
+          "x": 46,
+          "y": 15
+        },
+        "portType": "input"
+      },
+      "bits": 1
+    },
+    {
+      "id": "wire_1796680388809_fbeex75ad",
+      "points": [
+        {
+          "x": 41,
+          "y": 13
+        },
+        {
+          "x": 46,
+          "y": 13
+        }
+      ],
+      "startConnection": {
+        "pos": {
+          "x": 41,
+          "y": 13
+        },
+        "portType": "output"
+      },
+      "endConnection": {
+        "pos": {
+          "x": 46,
+          "y": 13
+        },
+        "portType": "input"
+      },
+      "bits": 1
+    },
+    {
+      "id": "wire_1796680678180",
+      "points": [
+        {
+          "x": 8,
+          "y": 22
+        },
+        {
+          "x": 10,
+          "y": 22
+        }
+      ],
+      "startConnection": {
+        "pos": {
+          "x": 8,
+          "y": 22
+        },
+        "portType": "output"
+      },
+      "endConnection": {
+        "pos": {
+          "x": 10,
+          "y": 22
+        },
+        "portType": "input"
+      }
+    },
+    {
+      "id": "wire_1796680681218",
+      "points": [
+        {
+          "x": 8,
+          "y": 25
+        },
+        {
+          "x": 10,
+          "y": 25
+        }
+      ],
+      "startConnection": {
+        "pos": {
+          "x": 8,
+          "y": 25
+        },
+        "portType": "output"
+      },
+      "endConnection": {
+        "pos": {
+          "x": 10,
+          "y": 25
+        },
+        "portType": "input"
+      }
+    },
+    {
+      "id": "wire_1796680682402",
+      "points": [
+        {
+          "x": 8,
+          "y": 28
+        },
+        {
+          "x": 10,
+          "y": 28
+        }
+      ],
+      "startConnection": {
+        "pos": {
+          "x": 8,
+          "y": 28
+        },
+        "portType": "output"
+      },
+      "endConnection": {
+        "pos": {
+          "x": 10,
+          "y": 28
+        },
+        "portType": "input"
+      }
+    },
+    {
+      "id": "wire_1796680686273",
+      "points": [
+        {
+          "x": 8,
+          "y": 31
+        },
+        {
+          "x": 10,
+          "y": 31
+        }
+      ],
+      "startConnection": {
+        "pos": {
+          "x": 8,
+          "y": 31
+        },
+        "portType": "output"
+      },
+      "endConnection": {
+        "pos": {
+          "x": 10,
+          "y": 31
+        },
+        "portType": "input"
+      }
+    },
+    {
+      "id": "wire_1796680688507",
+      "points": [
+        {
+          "x": 8,
+          "y": 34
+        },
+        {
+          "x": 10,
+          "y": 34
+        }
+      ],
+      "startConnection": {
+        "pos": {
+          "x": 8,
+          "y": 34
+        },
+        "portType": "output"
+      },
+      "endConnection": {
+        "pos": {
+          "x": 10,
+          "y": 34
+        },
+        "portType": "input"
+      }
+    },
+    {
+      "id": "wire_1796680690092",
+      "points": [
+        {
+          "x": 8,
+          "y": 37
+        },
+        {
+          "x": 10,
+          "y": 37
+        }
+      ],
+      "startConnection": {
+        "pos": {
+          "x": 8,
+          "y": 37
+        },
+        "portType": "output"
+      },
+      "endConnection": {
+        "pos": {
+          "x": 10,
+          "y": 37
+        },
+        "portType": "input"
+      }
+    },
+    {
+      "id": "wire_1796680789852",
+      "points": [
+        {
+          "x": 19.666666666666668,
+          "y": 15
+        },
+        {
+          "x": 21,
+          "y": 15
+        }
+      ],
+      "startConnection": {
+        "pos": {
+          "x": 19.666666666666668,
+          "y": 15
+        },
+        "portType": "output"
+      },
+      "endConnection": {
+        "pos": {
+          "x": 21,
+          "y": 15
+        },
+        "portType": "input"
+      }
+    },
+    {
+      "id": "wire_1796680792085",
+      "points": [
+        {
+          "x": 19.666666666666668,
+          "y": 8
+        },
+        {
+          "x": 21,
+          "y": 8
+        }
+      ],
+      "startConnection": {
+        "pos": {
+          "x": 19.666666666666668,
+          "y": 8
+        },
+        "portType": "output"
+      },
+      "endConnection": {
+        "pos": {
+          "x": 21,
+          "y": 8
+        },
+        "portType": "input"
+      }
+    },
+    {
+      "id": "wire_1796680809302",
+      "points": [
+        {
+          "x": 49.666666666666664,
+          "y": 14
+        },
+        {
+          "x": 51,
+          "y": 14
+        }
+      ],
+      "startConnection": {
+        "pos": {
+          "x": 49.666666666666664,
+          "y": 14
+        },
+        "portType": "output"
+      },
+      "endConnection": {
+        "pos": {
+          "x": 51,
+          "y": 14
+        },
+        "portType": "input"
+      }
+    },
+    {
+      "id": "wire_1796680810752",
+      "points": [
+        {
+          "x": 49.666666666666664,
+          "y": 7
+        },
+        {
+          "x": 51,
+          "y": 7
+        }
+      ],
+      "startConnection": {
+        "pos": {
+          "x": 49.666666666666664,
+          "y": 7
+        },
+        "portType": "output"
+      },
+      "endConnection": {
+        "pos": {
+          "x": 51,
+          "y": 7
+        },
+        "portType": "input"
+      }
+    }
+  ],
+  "wireJunctions": [],
+  "schematicComponents": {}
+}
