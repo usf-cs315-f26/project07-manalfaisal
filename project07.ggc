@@ -1,6 +1,6 @@
 {
   "version": "1.6",
-  "timestamp": "2026-12-07T22:37:27.985Z",
+  "timestamp": "2026-12-08T03:39:14.731Z",
   "name": "project07",
   "interface": {
     "inputs": [],
@@ -2936,7 +2936,7 @@
     {
       "id": "multiplexer_2_1789243671953",
       "type": "multiplexer",
-      "x": 58,
+      "x": 61,
       "y": 43,
       "props": {
         "selectorBits": 1,
@@ -2975,7 +2975,7 @@
     {
       "id": "tunnel_61_1789243706378",
       "type": "tunnel",
-      "x": 56,
+      "x": 59,
       "y": 41,
       "props": {
         "label": "WDsl_4",
@@ -6356,12 +6356,16 @@
     {
       "id": "tunnel_172_1796681558626",
       "type": "tunnel",
-      "x": 62,
-      "y": 41,
+      "x": 64,
+      "y": 45,
       "props": {
         "label": "WD_4",
         "rotation": 0,
-        "direction": "input"
+        "direction": "input",
+        "hasError": false,
+        "hasWarning": false,
+        "errorMessageId": "",
+        "errorDetails": {}
       },
       "ports": [
         {
@@ -6415,6 +6419,276 @@
           "x": 0,
           "y": 1,
           "direction": "input"
+        }
+      ]
+    },
+    {
+      "id": "multiplexer_6_1796683152149",
+      "type": "multiplexer",
+      "x": 103,
+      "y": 19,
+      "props": {
+        "selectorBits": 2,
+        "bits": 64,
+        "label": "",
+        "selectorPosition": "bottom",
+        "rotation": 0,
+        "hasError": true,
+        "hasWarning": false,
+        "errorMessageId": "inputNotConnected",
+        "errorDetails": {
+          "portName": "3",
+          "connectedComponentId": null,
+          "component_label": ""
+        }
+      },
+      "ports": [
+        {
+          "name": "0",
+          "x": 0,
+          "y": 1,
+          "direction": "input"
+        },
+        {
+          "name": "1",
+          "x": 0,
+          "y": 2,
+          "direction": "input"
+        },
+        {
+          "name": "2",
+          "x": 0,
+          "y": 3,
+          "direction": "input"
+        },
+        {
+          "name": "3",
+          "x": 0,
+          "y": 4,
+          "direction": "input"
+        },
+        {
+          "name": "sel",
+          "x": 1,
+          "y": 5,
+          "direction": "input"
+        },
+        {
+          "name": "0",
+          "x": 2,
+          "y": 3,
+          "direction": "output"
+        }
+      ]
+    },
+    {
+      "id": "tunnel_1796683189540_pl2kzozg9",
+      "type": "tunnel",
+      "x": 100,
+      "y": 20,
+      "props": {
+        "label": "WD_4",
+        "rotation": 180,
+        "direction": "output"
+      },
+      "ports": [
+        {
+          "name": "0",
+          "x": 2,
+          "y": 1,
+          "direction": "output"
+        }
+      ]
+    },
+    {
+      "id": "tunnel_1796683223487_pbr8ink4r",
+      "type": "tunnel",
+      "x": 100,
+      "y": 21,
+      "props": {
+        "label": "ALUR_3",
+        "rotation": 180,
+        "direction": "output"
+      },
+      "ports": [
+        {
+          "name": "0",
+          "x": 2,
+          "y": 1,
+          "direction": "output"
+        }
+      ]
+    },
+    {
+      "id": "tunnel_177_1796683265665",
+      "type": "tunnel",
+      "x": 105,
+      "y": 24,
+      "props": {
+        "label": "FRD0sel",
+        "rotation": 0,
+        "direction": "output"
+      },
+      "ports": [
+        {
+          "name": "0",
+          "x": 0,
+          "y": 1,
+          "direction": "output"
+        }
+      ]
+    },
+    {
+      "id": "multiplexer_1796684923385_ei4284jrd",
+      "type": "multiplexer",
+      "x": 104,
+      "y": 31,
+      "props": {
+        "selectorBits": 2,
+        "bits": 64,
+        "label": "",
+        "selectorPosition": "bottom",
+        "rotation": 0,
+        "hasError": false,
+        "hasWarning": false,
+        "errorMessageId": "",
+        "errorDetails": {}
+      },
+      "ports": [
+        {
+          "name": "0",
+          "x": 0,
+          "y": 1,
+          "direction": "input"
+        },
+        {
+          "name": "1",
+          "x": 0,
+          "y": 2,
+          "direction": "input"
+        },
+        {
+          "name": "2",
+          "x": 0,
+          "y": 3,
+          "direction": "input"
+        },
+        {
+          "name": "3",
+          "x": 0,
+          "y": 4,
+          "direction": "input"
+        },
+        {
+          "name": "sel",
+          "x": 1,
+          "y": 5,
+          "direction": "input"
+        },
+        {
+          "name": "0",
+          "x": 2,
+          "y": 3,
+          "direction": "output"
+        }
+      ]
+    },
+    {
+      "id": "tunnel_1796684923385_up0xpn8rw",
+      "type": "tunnel",
+      "x": 101,
+      "y": 32,
+      "props": {
+        "label": "WD_4",
+        "rotation": 180,
+        "direction": "output"
+      },
+      "ports": [
+        {
+          "name": "0",
+          "x": 2,
+          "y": 1,
+          "direction": "output"
+        }
+      ]
+    },
+    {
+      "id": "tunnel_1796684923385_qxot2hiwe",
+      "type": "tunnel",
+      "x": 101,
+      "y": 33,
+      "props": {
+        "label": "ALUR_3",
+        "rotation": 180,
+        "direction": "output"
+      },
+      "ports": [
+        {
+          "name": "0",
+          "x": 2,
+          "y": 1,
+          "direction": "output"
+        }
+      ]
+    },
+    {
+      "id": "tunnel_1796684923385_q2v73ojxs",
+      "type": "tunnel",
+      "x": 106,
+      "y": 36,
+      "props": {
+        "label": "FRD1sel",
+        "rotation": 0,
+        "direction": "output"
+      },
+      "ports": [
+        {
+          "name": "0",
+          "x": 0,
+          "y": 1,
+          "direction": "output"
+        }
+      ]
+    },
+    {
+      "id": "constant_7_1796701098114",
+      "type": "constant",
+      "x": 102,
+      "y": 35,
+      "props": {
+        "value": 0,
+        "base": 10,
+        "bits": 64,
+        "rotation": 0,
+        "label": ""
+      },
+      "ports": [
+        {
+          "name": "0",
+          "x": 1,
+          "y": 0,
+          "direction": "output"
+        }
+      ]
+    },
+    {
+      "id": "constant_1796701149150_sw6h7xnx3",
+      "type": "constant",
+      "x": 101,
+      "y": 23,
+      "props": {
+        "value": 0,
+        "base": 10,
+        "bits": 64,
+        "rotation": 0,
+        "label": ""
+      },
+      "ports": [
+        {
+          "name": "0",
+          "x": 1,
+          "y": 0,
+          "direction": "output"
         }
       ]
     }
@@ -8696,7 +8970,7 @@
       "id": "wire_1789243692104",
       "points": [
         {
-          "x": 60,
+          "x": 63,
           "y": 45
         },
         {
@@ -8714,7 +8988,7 @@
       ],
       "startConnection": {
         "pos": {
-          "x": 60,
+          "x": 63,
           "y": 45
         },
         "portType": "output"
@@ -11519,7 +11793,7 @@
           "y": 44
         },
         {
-          "x": 58,
+          "x": 61,
           "y": 44
         }
       ],
@@ -11532,7 +11806,7 @@
       },
       "endConnection": {
         "pos": {
-          "x": 58,
+          "x": 61,
           "y": 44
         },
         "portType": "input"
@@ -12459,7 +12733,7 @@
           "y": 45
         },
         {
-          "x": 58,
+          "x": 61,
           "y": 45
         }
       ],
@@ -12472,7 +12746,7 @@
       },
       "endConnection": {
         "pos": {
-          "x": 58,
+          "x": 61,
           "y": 45
         },
         "portType": "input"
@@ -13220,182 +13494,6 @@
       "bits": 64
     },
     {
-      "id": "wire_1792623078271",
-      "points": [
-        {
-          "x": 93,
-          "y": 30
-        },
-        {
-          "x": 112,
-          "y": 30
-        },
-        {
-          "x": 112,
-          "y": 31
-        },
-        {
-          "x": 117,
-          "y": 31
-        }
-      ],
-      "startConnection": {
-        "pos": {
-          "x": 93,
-          "y": 30
-        },
-        "portType": "output"
-      },
-      "endConnection": {
-        "pos": {
-          "x": 117,
-          "y": 31
-        },
-        "portType": "input"
-      },
-      "bits": 64
-    },
-    {
-      "id": "wire_1792623089247",
-      "points": [
-        {
-          "x": 112,
-          "y": 30
-        },
-        {
-          "x": 112,
-          "y": 22
-        },
-        {
-          "x": 120,
-          "y": 22
-        }
-      ],
-      "startConnection": {
-        "pos": {
-          "x": 93,
-          "y": 30
-        },
-        "portType": "output"
-      },
-      "endConnection": {
-        "pos": {
-          "x": 120,
-          "y": 22
-        },
-        "portType": "input"
-      },
-      "bits": 64
-    },
-    {
-      "id": "wire_1792623120405",
-      "points": [
-        {
-          "x": 93,
-          "y": 32
-        },
-        {
-          "x": 111,
-          "y": 32
-        },
-        {
-          "x": 111,
-          "y": 36
-        },
-        {
-          "x": 111,
-          "y": 37
-        },
-        {
-          "x": 134,
-          "y": 37
-        }
-      ],
-      "startConnection": {
-        "pos": {
-          "x": 93,
-          "y": 32
-        },
-        "portType": "output"
-      },
-      "endConnection": {
-        "pos": {
-          "x": 134,
-          "y": 37
-        },
-        "portType": "input"
-      },
-      "bits": 64
-    },
-    {
-      "id": "wire_1792623145697",
-      "points": [
-        {
-          "x": 111,
-          "y": 32
-        },
-        {
-          "x": 111,
-          "y": 23
-        },
-        {
-          "x": 120,
-          "y": 23
-        }
-      ],
-      "startConnection": {
-        "pos": {
-          "x": 93,
-          "y": 32
-        },
-        "portType": "output"
-      },
-      "endConnection": {
-        "pos": {
-          "x": 120,
-          "y": 23
-        },
-        "portType": "input"
-      },
-      "bits": 64
-    },
-    {
-      "id": "wire_1792623165809",
-      "points": [
-        {
-          "x": 113,
-          "y": 37
-        },
-        {
-          "x": 113,
-          "y": 41
-        },
-        {
-          "x": 113,
-          "y": 42
-        },
-        {
-          "x": 116,
-          "y": 42
-        }
-      ],
-      "startConnection": {
-        "pos": {
-          "x": 93,
-          "y": 32
-        },
-        "portType": "output"
-      },
-      "endConnection": {
-        "pos": {
-          "x": 116,
-          "y": 42
-        },
-        "portType": "input"
-      },
-      "bits": 64
-    },
-    {
       "id": "wire_1796681086452",
       "points": [
         {
@@ -13735,64 +13833,504 @@
       "id": "wire_1796683036210",
       "points": [
         {
-          "x": 58,
+          "x": 61,
           "y": 42
         },
         {
-          "x": 59,
+          "x": 62,
           "y": 42
         },
         {
-          "x": 59,
+          "x": 62,
           "y": 43
         }
       ],
       "startConnection": {
         "pos": {
-          "x": 58,
+          "x": 61,
           "y": 42
         },
         "portType": "output"
       },
       "endConnection": {
         "pos": {
-          "x": 59,
+          "x": 62,
           "y": 43
+        },
+        "portType": "input"
+      },
+      "bits": 1
+    },
+    {
+      "id": "wire_1796683269446",
+      "points": [
+        {
+          "x": 105,
+          "y": 25
+        },
+        {
+          "x": 104,
+          "y": 25
+        },
+        {
+          "x": 104,
+          "y": 24
+        }
+      ],
+      "startConnection": {
+        "pos": {
+          "x": 105,
+          "y": 25
+        },
+        "portType": "output"
+      },
+      "endConnection": {
+        "pos": {
+          "x": 104,
+          "y": 24
         },
         "portType": "input"
       }
     },
     {
-      "id": "wire_1796683042511",
+      "id": "wire_1796684923385_ap0mv1ow9",
       "points": [
         {
-          "x": 61,
-          "y": 45
+          "x": 103,
+          "y": 33
         },
         {
-          "x": 61,
+          "x": 104,
+          "y": 33
+        }
+      ],
+      "startConnection": {
+        "pos": {
+          "x": 103,
+          "y": 33
+        },
+        "portType": "output"
+      },
+      "endConnection": {
+        "pos": {
+          "x": 104,
+          "y": 33
+        },
+        "portType": "input"
+      }
+    },
+    {
+      "id": "wire_1796684923385_2mg9d1yra",
+      "points": [
+        {
+          "x": 103,
+          "y": 34
+        },
+        {
+          "x": 104,
+          "y": 34
+        }
+      ],
+      "startConnection": {
+        "pos": {
+          "x": 103,
+          "y": 34
+        },
+        "portType": "output"
+      },
+      "endConnection": {
+        "pos": {
+          "x": 104,
+          "y": 34
+        },
+        "portType": "input"
+      }
+    },
+    {
+      "id": "wire_1796684923385_pehe30ia9",
+      "points": [
+        {
+          "x": 106,
+          "y": 37
+        },
+        {
+          "x": 105,
+          "y": 37
+        },
+        {
+          "x": 105,
+          "y": 36
+        }
+      ],
+      "startConnection": {
+        "pos": {
+          "x": 106,
+          "y": 37
+        },
+        "portType": "output"
+      },
+      "endConnection": {
+        "pos": {
+          "x": 105,
+          "y": 36
+        },
+        "portType": "input"
+      }
+    },
+    {
+      "id": "wire_1796685164401",
+      "points": [
+        {
+          "x": 106,
+          "y": 34
+        },
+        {
+          "x": 112,
+          "y": 34
+        },
+        {
+          "x": 112,
+          "y": 37
+        },
+        {
+          "x": 134,
+          "y": 37
+        }
+      ],
+      "startConnection": {
+        "pos": {
+          "x": 106,
+          "y": 34
+        },
+        "portType": "output"
+      },
+      "endConnection": {
+        "pos": {
+          "x": 134,
+          "y": 37
+        },
+        "portType": "input"
+      }
+    },
+    {
+      "id": "wire_1796685190968",
+      "points": [
+        {
+          "x": 112,
+          "y": 37
+        },
+        {
+          "x": 112,
           "y": 42
         },
         {
-          "x": 62,
+          "x": 116,
           "y": 42
         }
       ],
       "startConnection": {
         "pos": {
-          "x": 60,
+          "x": 106,
+          "y": 34
+        },
+        "portType": "output"
+      },
+      "endConnection": {
+        "pos": {
+          "x": 116,
+          "y": 42
+        },
+        "portType": "input"
+      }
+    },
+    {
+      "id": "wire_1796685198784",
+      "points": [
+        {
+          "x": 93,
+          "y": 32
+        },
+        {
+          "x": 104,
+          "y": 32
+        }
+      ],
+      "startConnection": {
+        "pos": {
+          "x": 93,
+          "y": 32
+        },
+        "portType": "output"
+      },
+      "endConnection": {
+        "pos": {
+          "x": 104,
+          "y": 32
+        },
+        "portType": "input"
+      }
+    },
+    {
+      "id": "wire_1796685213384",
+      "points": [
+        {
+          "x": 93,
+          "y": 30
+        },
+        {
+          "x": 98,
+          "y": 30
+        },
+        {
+          "x": 98,
+          "y": 20
+        },
+        {
+          "x": 103,
+          "y": 20
+        }
+      ],
+      "startConnection": {
+        "pos": {
+          "x": 93,
+          "y": 30
+        },
+        "portType": "output"
+      },
+      "endConnection": {
+        "pos": {
+          "x": 103,
+          "y": 20
+        },
+        "portType": "input"
+      }
+    },
+    {
+      "id": "wire_1796685234269",
+      "points": [
+        {
+          "x": 112,
+          "y": 34
+        },
+        {
+          "x": 112,
+          "y": 23
+        },
+        {
+          "x": 120,
+          "y": 23
+        }
+      ],
+      "startConnection": {
+        "pos": {
+          "x": 106,
+          "y": 34
+        },
+        "portType": "output"
+      },
+      "endConnection": {
+        "pos": {
+          "x": 120,
+          "y": 23
+        },
+        "portType": "input"
+      }
+    },
+    {
+      "id": "wire_1796685251567",
+      "points": [
+        {
+          "x": 105,
+          "y": 22
+        },
+        {
+          "x": 120,
+          "y": 22
+        }
+      ],
+      "startConnection": {
+        "pos": {
+          "x": 105,
+          "y": 22
+        },
+        "portType": "output"
+      },
+      "endConnection": {
+        "pos": {
+          "x": 120,
+          "y": 22
+        },
+        "portType": "input"
+      }
+    },
+    {
+      "id": "wire_1796685401184",
+      "points": [
+        {
+          "x": 102,
+          "y": 21
+        },
+        {
+          "x": 103,
+          "y": 21
+        }
+      ],
+      "startConnection": {
+        "pos": {
+          "x": 102,
+          "y": 21
+        },
+        "portType": "output"
+      },
+      "endConnection": {
+        "pos": {
+          "x": 103,
+          "y": 21
+        },
+        "portType": "input"
+      }
+    },
+    {
+      "id": "wire_1796685402851",
+      "points": [
+        {
+          "x": 102,
+          "y": 22
+        },
+        {
+          "x": 103,
+          "y": 22
+        }
+      ],
+      "startConnection": {
+        "pos": {
+          "x": 102,
+          "y": 22
+        },
+        "portType": "output"
+      },
+      "endConnection": {
+        "pos": {
+          "x": 103,
+          "y": 22
+        },
+        "portType": "input"
+      }
+    },
+    {
+      "id": "wire_1796685424219",
+      "points": [
+        {
+          "x": 110,
+          "y": 22
+        },
+        {
+          "x": 110,
+          "y": 31
+        },
+        {
+          "x": 117,
+          "y": 31
+        }
+      ],
+      "startConnection": {
+        "pos": {
+          "x": 105,
+          "y": 22
+        },
+        "portType": "output"
+      },
+      "endConnection": {
+        "pos": {
+          "x": 117,
+          "y": 31
+        },
+        "portType": "input"
+      }
+    },
+    {
+      "id": "wire_1796701048896",
+      "points": [
+        {
+          "x": 63,
+          "y": 45
+        },
+        {
+          "x": 63,
+          "y": 46
+        },
+        {
+          "x": 64,
+          "y": 46
+        }
+      ],
+      "startConnection": {
+        "pos": {
+          "x": 63,
           "y": 45
         },
         "portType": "output"
       },
       "endConnection": {
-        "componentId": "tunnel_172_1796681558626",
-        "portIndex": 0,
-        "portType": "input",
         "pos": {
-          "x": 62,
-          "y": 42
+          "x": 64,
+          "y": 46
+        },
+        "portType": "input"
+      }
+    },
+    {
+      "id": "wire_1796701107347",
+      "points": [
+        {
+          "x": 103,
+          "y": 35
+        },
+        {
+          "x": 104,
+          "y": 35
         }
+      ],
+      "startConnection": {
+        "pos": {
+          "x": 103,
+          "y": 35
+        },
+        "portType": "output"
+      },
+      "endConnection": {
+        "pos": {
+          "x": 104,
+          "y": 35
+        },
+        "portType": "input"
+      }
+    },
+    {
+      "id": "wire_1796701153415",
+      "points": [
+        {
+          "x": 102,
+          "y": 23
+        },
+        {
+          "x": 103,
+          "y": 23
+        }
+      ],
+      "startConnection": {
+        "pos": {
+          "x": 102,
+          "y": 23
+        },
+        "portType": "output"
+      },
+      "endConnection": {
+        "pos": {
+          "x": 103,
+          "y": 23
+        },
+        "portType": "input"
       }
     }
   ],
@@ -13888,34 +14426,26 @@
     {
       "pos": {
         "x": 112,
-        "y": 30
-      },
-      "sourceWireIndex": 235,
-      "connectedWireId": "wire_1792623089247"
-    },
-    {
-      "pos": {
-        "x": 111,
-        "y": 32
-      },
-      "sourceWireIndex": 237,
-      "connectedWireId": "wire_1792623145697"
-    },
-    {
-      "pos": {
-        "x": 113,
         "y": 37
       },
-      "sourceWireIndex": 237,
-      "connectedWireId": "wire_1792623165809"
+      "sourceWireIndex": 254,
+      "connectedWireId": "wire_1796685190968"
     },
     {
       "pos": {
-        "x": 61,
-        "y": 45
+        "x": 112,
+        "y": 34
       },
-      "sourceWireIndex": 78,
-      "connectedWireId": "wire_1796683042511"
+      "sourceWireIndex": 254,
+      "connectedWireId": "wire_1796685234269"
+    },
+    {
+      "pos": {
+        "x": 110,
+        "y": 22
+      },
+      "sourceWireIndex": 257,
+      "connectedWireId": "wire_1796685424219"
     }
   ],
   "schematicComponents": {}
